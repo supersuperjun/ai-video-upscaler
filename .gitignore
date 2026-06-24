@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp frames & logs
+temp_frames/
+*.log
+
+# Tools (large binaries - download per README)
+tools/
+
+# Video files (too large for git)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.flv
+*.wmv
+*.mts
+*.m2ts
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# FFmpeg source
+FFmpeg-n5.1.10/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
