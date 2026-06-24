@@ -7,11 +7,12 @@ param(
 $ScriptVersion = "1.0.0"
 
 # ========================== CONFIGURATION ==========================
-$FFmpegPath     = "D:\vides\tools\ffmpeg\bin\ffmpeg.exe"
-$FFprobePath    = "D:\vides\tools\ffmpeg\bin\ffprobe.exe"
-$RealESRGANPath = "D:\vides\tools\realesrgan\realesrgan-ncnn-vulkan.exe"
-$ModelsPath     = "D:\vides\tools\realesrgan\models"
-$TempRoot       = "D:\vides\temp_frames"
+$ScriptDir      = Split-Path -Parent $MyInvocation.MyCommand.Definition
+$FFmpegPath     = Join-Path $ScriptDir "tools\ffmpeg\bin\ffmpeg.exe"
+$FFprobePath    = Join-Path $ScriptDir "tools\ffmpeg\bin\ffprobe.exe"
+$RealESRGANPath = Join-Path $ScriptDir "tools\realesrgan\realesrgan-ncnn-vulkan.exe"
+$ModelsPath     = Join-Path $ScriptDir "tools\realesrgan\models"
+$TempRoot       = Join-Path $ScriptDir "temp_frames"
 
 $VideoTypes   = @("*.mp4","*.mkv","*.avi","*.mov","*.webm","*.flv","*.wmv","*.mts","*.m2ts")
 $TargetWidth  = 2560

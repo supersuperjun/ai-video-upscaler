@@ -31,24 +31,25 @@
 ```bash
 # FFmpeg 8.1.1 (essentials build, 含 QSV)
 # 下载地址: https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip
-# 解压到: D:\vides\tools\ffmpeg\bin\
+# 解压到: ./tools/ffmpeg/
 
 # Real-ESRGAN-ncnn-vulkan (含模型)
 # 下载地址: https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesrgan-ncnn-vulkan-20220424-windows.zip
-# 解压到: D:\vides\tools\realesrgan\
+# 解压到: ./tools/realesrgan/
 ```
 
 ### 2. 目录结构
 
 ```
-D:\vides\
+.
 ├── up2k.py                    # 主脚本
+├── up2k.ps1                   # PowerShell 版本
 ├── README.md
-└── tools\
-    ├── ffmpeg\bin\
-    │   └── ffmpeg.exe
+└── tools/
+    ├── ffmpeg/bin/
+    │   ├── ffmpeg.exe
     │   └── ffprobe.exe
-    └── realesrgan\
+    └── realesrgan/
         ├── realesrgan-ncnn-vulkan.exe
         ├── vcomp140.dll
         └── models\
@@ -65,7 +66,7 @@ D:\vides\
 ```bash
 # 基本用法
 python up2k.py myvideo.mp4
-python up2k.py D:\videos\batch_folder
+python up2k.py C:\videos\batch_folder
 
 # 指定目标分辨率
 python up2k.py myvideo.mp4 --target 2K

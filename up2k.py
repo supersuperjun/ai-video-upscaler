@@ -18,12 +18,13 @@ from pathlib import Path
 from threading import Lock
 
 # ── Config ─────────────────────────────────────────────────────────
-TOOLS_DIR = Path(r"D:\vides\tools")
-FFMPEG    = TOOLS_DIR / "ffmpeg" / "bin" / "ffmpeg.exe"
-FFPROBE   = TOOLS_DIR / "ffmpeg" / "bin" / "ffprobe.exe"
-REALESRGAN = TOOLS_DIR / "realesrgan" / "realesrgan-ncnn-vulkan.exe"
+BASE_DIR    = Path(__file__).resolve().parent
+TOOLS_DIR   = BASE_DIR / "tools"
+FFMPEG      = TOOLS_DIR / "ffmpeg" / "bin" / "ffmpeg.exe"
+FFPROBE     = TOOLS_DIR / "ffmpeg" / "bin" / "ffprobe.exe"
+REALESRGAN  = TOOLS_DIR / "realesrgan" / "realesrgan-ncnn-vulkan.exe"
 MODELS_DIR  = TOOLS_DIR / "realesrgan" / "models"
-TEMP_ROOT   = Path(r"D:\vides\temp_frames")
+TEMP_ROOT   = BASE_DIR / "temp_frames"
 
 VIDEO_EXTS = {".mp4", ".mkv", ".avi", ".mov", ".webm", ".flv", ".wmv", ".mts", ".m2ts"}
 
